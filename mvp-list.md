@@ -17,11 +17,11 @@
 * User can view a list of events
 * Users can RSVP to attend events
 
-## 5. Search (10/10/19, 2 day)
+## 5. Search (10/08/19, 2 day)
 * by location
 * by group (group name)
 
-## 6. Calendar (on group page) (10/08/19, 1 days)
+## 6. Calendar (on group page) (10/10/19, 1 days)
 * Calendars will display all events
 
 ## 7. Production README (10/11/19, 0.5 days)
