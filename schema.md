@@ -35,5 +35,17 @@
 | time        | string  | not null                  |
 
 # RSVPs
+| column name | data type | details             |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| event_id    | integer   | not null, foreign key     |
+
 
 # Users-Groups
+| column name | data type | details             |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| group_id    | integer   | not null, foreign key     |
+
