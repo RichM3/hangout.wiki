@@ -1,3 +1,5 @@
+# USERS
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,6 +11,8 @@
 | updated_at      | datetime  | not null                  |
 
 
+# Groups
+
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -17,3 +21,10 @@
 | leader      | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+
+# Events
+
+# RSVPs
+
+# Users-Groups
