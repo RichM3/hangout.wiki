@@ -31,12 +31,15 @@
 # Events
 
 | column name     | data type | details                   |
-|-------------|---------|---------------------------|
-| id          | integer | not null, primary key     |
-| eventname   | string  | not null, indexed, unique |
-| description | string  | not null                  |
-| location    | string  | not null                  |
-| time        | string  | not null                  |
+|-------------|----------|---------------------------|
+| id          | integer  | not null, primary key     |
+| eventname   | string   | not null, indexed, unique |
+| description | string   | not null                  |
+| location    | string   | not null                  |
+| time        | string   | not null                  |
+| group_id    | string   | not null                  |
+| created_at  | datetime | not null                  |
+| updated_at  | datetime | not null                  |
 
 * index on eventname, unique: true
 
