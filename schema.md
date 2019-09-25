@@ -30,7 +30,7 @@
 
 # Events
 
-| column name     | data type | details                   |
+| column name | data type| details                   |
 |-------------|----------|---------------------------|
 | id          | integer  | not null, primary key     |
 | eventname   | string   | not null, indexed, unique |
@@ -44,7 +44,7 @@
 * index on eventname, unique: true
 
 # RSVPs
-| column name | data type | details             |
+| column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
@@ -52,7 +52,7 @@
 
 
 # Users-Groups
-| column name | data type | details             |
+| column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
