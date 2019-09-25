@@ -17,6 +17,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | groupname   | string    | not null, indexed, unique |
+| description | string    | not null                  |
 | location    | string    | not null                  |
 | leader      | integer   | not null                  |
 | created_at  | datetime  | not null                  |
@@ -24,6 +25,14 @@
 
 
 # Events
+
+| column name     | data type | details                   |
+|-------------|---------|---------------------------|
+| id          | integer | not null, primary key     |
+| eventname   | string  | not null, indexed, unique |
+| description | string  | not null                  |
+| location    | string  | not null                  |
+| time        | string  | not null                  |
 
 # RSVPs
 
