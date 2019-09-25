@@ -17,7 +17,7 @@
 * User can view a list of events
 * Users can RSVP to attend events
 
-## 5. Calendar (on group page) (10/08/19, 2 day)
+## 5. Calendar (on group page) (10/08/19, 2 days)
 * Calendars will display all events
 * Users will be able to link to the event
 
@@ -25,4 +25,4 @@
 * by location
 * by group (group name)
 
-## 7. Production README (10/11/19, 1 day)
+## 7. Production README (10/11/19, 0.5 days)
