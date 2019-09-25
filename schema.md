@@ -10,6 +10,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 # Groups
 
@@ -23,6 +26,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
+* index on groupname, unique: true
 
 # Events
 
@@ -33,6 +37,8 @@
 | description | string  | not null                  |
 | location    | string  | not null                  |
 | time        | string  | not null                  |
+
+* index on eventname, unique: true
 
 # RSVPs
 | column name | data type | details             |
