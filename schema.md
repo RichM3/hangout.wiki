@@ -36,7 +36,7 @@
 | eventname   | string   | not null, indexed, unique |
 | description | string   | not null                  |
 | location    | string   | not null                  |
-| time        | string   | not null                  |
+| datetime    | datetime | not null                  |
 | group_id    | string   | not null                  |
 | created_at  | datetime | not null                  |
 | updated_at  | datetime | not null                  |
