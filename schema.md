@@ -22,7 +22,7 @@
 | groupname   | string    | not null, indexed, unique |
 | description | string    | not null                  |
 | location    | string    | not null                  |
-| leader      | integer   | not null                  |
+| leader_id   | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
