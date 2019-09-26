@@ -1,0 +1,59 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "Joe333",
+        email: "joe333@gmail.com",
+      }
+      2: {
+        id: 2,
+        username: "mark333",
+        email: "mark333@gmail.com"
+      }
+    }
+    groups: {
+      1: {
+        id: 1,
+        groupname: "NycSoccor",
+        description: "NY Soccor for all",
+        location: "Central Park, NYC",
+        leader_id: 1
+      }
+      2: {
+        id: 2,
+        groupname: "NycChess",
+        description: "NY Chess for all",
+        location: "Bryant Park, NYC",
+        leader_id: 2
+      }
+    }
+    events: {
+      1: {
+        id: 1
+        eventname: "Oct Soccor Game 1"
+        description: "First Soccor Game of October"
+        location: "Central Park"
+        datetime: '10/01/2019 11:00:00'
+        group_id: 1
+      }
+      2: {
+        id: 2
+        eventname: "Oct Chess Game 1"
+        description: "First Chess Game of October"
+        location: "Bryant Park"
+        datetime: '10/01/2019 11:00:00'
+        group_id: 2
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect Login Credentials"],
+    joinGroupForm: ["Request to join group form must not be incomplete"],
+  },
+  session: { currentUserId: 42 }
+}
+
