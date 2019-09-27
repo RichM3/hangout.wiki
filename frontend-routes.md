@@ -1,3 +1,4 @@
+```
 ▪ Root
   • App
       ⁃ NavBar
@@ -21,3 +22,4 @@
   • GroupsIndex
 ▪ /events
   • EventForm (new/create)
+```
