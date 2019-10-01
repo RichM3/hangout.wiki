@@ -34,8 +34,8 @@
         groupname: "NycChess",
         description: "NY Chess for all",
         location: "Bryant Park, NYC",
-        leader_id: 2
-        memberIds: [4,9,11]
+        leader_id: 2,
+        memberIds: [4,9,11],
         eventIds: [9,4,5,8]
       }
     }
