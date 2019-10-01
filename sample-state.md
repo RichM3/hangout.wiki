@@ -46,7 +46,9 @@
         description: "First Soccor Game of October"
         location: "Central Park"
         datetime: '10/01/2019 11:00:00'
-        group_id: 1
+        groupId: 1,
+        hostId: 3,
+        attendees: [5,6,9]
       }
       2: {
         id: 2
@@ -54,7 +56,9 @@
         description: "First Chess Game of October"
         location: "Bryant Park"
         datetime: '10/01/2019 11:00:00'
-        group_id: 2
+        groupId: 2,
+        hostId: 5,
+        attendees: [1,2,7]
       }
     }
   },
