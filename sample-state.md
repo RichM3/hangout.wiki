@@ -7,7 +7,8 @@
         username: "Joe333",
         email: "joe333@gmail.com",
         groupIds: [1,2,3],
-        eventIds: [1,2,3]
+        eventIds: [1,2,3],
+        leaderIds: [1]
       }
       2: {
         id: 2,
@@ -15,6 +16,7 @@
         email: "mark333@gmail.com"
         groupIds: [3,4,5,6],
         eventsIds: [3,4,5,6]
+        leaderIds: [3,6]
       }
     }
     groups: {
