@@ -10,6 +10,7 @@ users
 
 	•	GET /api/users - returns the user information and user groups subscribed to and events
 	•	POST /api/users - sign up
+---------------------------
 	•	GET /api/users/:id - show
 	•	PATCH /api/users/:id - edit
 	•	get /api/groups/:group_id/users - index - (list users groups)
