@@ -20,7 +20,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | groupname   | string    | not null, indexed, unique |
-| description | string    | not null                  |
+| description | text      | not null                  |
 | location    | string    | not null                  |
 | leader_id   | integer   | not null                  |
 | created_at  | datetime  | not null                  |
@@ -36,7 +36,8 @@
 | eventname   | string   | not null, indexed, unique |
 | description | string   | not null                  |
 | location    | string   | not null                  |
-| datetime    | datetime | not null                  |
+| starttime   | datetime | not null                  |
+| endtime     | datetime | not null                  |
 | group_id    | string   | not null                  |
 | created_at  | datetime | not null                  |
 | updated_at  | datetime | not null                  |
@@ -49,6 +50,7 @@
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
 | event_id    | integer   | not null, foreign key     |
+| attending   | boolean   | not null, foreign key     |
 
 
 # Users-Groups
