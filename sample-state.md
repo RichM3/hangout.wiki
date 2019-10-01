@@ -25,7 +25,9 @@
         groupname: "NycSoccor",
         description: "NY Soccor for all",
         location: "Central Park, NYC",
-        leader_id: 1
+        leader_id: 1,
+        memberIds: [3,4,5],
+        eventIds: [12,14,6]
       }
       2: {
         id: 2,
@@ -33,6 +35,8 @@
         description: "NY Chess for all",
         location: "Bryant Park, NYC",
         leader_id: 2
+        memberIds: [4,9,11]
+        eventIds: [9,4,5,8]
       }
     }
     events: {
