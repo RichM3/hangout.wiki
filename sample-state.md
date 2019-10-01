@@ -6,11 +6,13 @@
         id: 1,
         username: "Joe333",
         email: "joe333@gmail.com",
+        groupIds: [1,2,3]
       }
       2: {
         id: 2,
         username: "mark333",
         email: "mark333@gmail.com"
+        groupIds: [3,4,5,6]
       }
     }
     groups: {
