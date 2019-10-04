@@ -34,7 +34,7 @@
 |-------------|----------|---------------------------|
 | id          | integer  | not null, primary key     |
 | eventname   | string   | not null, indexed, unique |
-| description | string   | not null                  |
+| description | text     | not null                  |
 | location    | string   | not null                  |
 | starttime   | datetime | not null                  |
 | endtime     | datetime | not null                  |
