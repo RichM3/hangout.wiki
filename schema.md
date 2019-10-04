@@ -38,7 +38,7 @@
 | location    | string   | not null                  |
 | starttime   | datetime | not null                  |
 | endtime     | datetime | not null                  |
-| group_id    | string   | not null                  |
+| group_id    | integer  | not null                  |
 | created_at  | datetime | not null                  |
 | updated_at  | datetime | not null                  |
 
