@@ -9,7 +9,7 @@
 
 ## 3. Groups and joining groups (10/04/19, 2 day)
 * Users can create groups
-* Users can view an list of groups and join
+* Users can view a list of groups and join
 * Users can leave groups
 
 ## 4. Events and RSVPs (10/06/19, 2 days)
